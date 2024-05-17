@@ -1,1 +1,0 @@
-AG-demeaux lab wiki is a space to organize lab-related materials. It can be a general information about organisation in the lab to codes for projects that might be useful for everyone.
