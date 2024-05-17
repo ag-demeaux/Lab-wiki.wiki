@@ -4,6 +4,6 @@ Welcome to the AG-demeaux lab wiki
 ### General info
 ------------------------------------
 
-[[How to edit wiki]]  
+[[Updating wiki pages]]  
 [[Lab meetings]]  
 [[Journal clubs and Lab sessions]]  
