@@ -1,3 +1,4 @@
+
 ## Contents
 
 [Wiki home](https://github.com/crolllab/Lab-Wiki/wiki)
@@ -11,6 +12,3 @@ _General info_
 [[Home office, open door, office space, keys, campus card]]  
 [[Slack and lab emails]]  
 [[Attending meetings and conferences]]  
-
-_Seminars at UNINE_  
-[[Institute and internal seminars]]  
