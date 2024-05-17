@@ -10,4 +10,4 @@ Welcome to the AG-demeaux lab wiki
 
 ### Codes for analysing NGS data
 ------------------------------------
-[[RNA seq analysis(trimming to gene count]] 
+[[RNA seq analysis(trimming to gene count)]] 
