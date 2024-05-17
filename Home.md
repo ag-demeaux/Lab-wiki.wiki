@@ -1,6 +1,6 @@
 Welcome to the AG-demeaux Lab-wiki!!
 
-## Meetings, communication and advice
+### General info
 ------------------------------------
 
 [[General info on wiki]]  
