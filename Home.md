@@ -10,3 +10,4 @@ Welcome to the AG-demeaux lab wiki
 
 ### Codes for analysing NGS data
 ------------------------------------
+[[DNA seq analysis]] 
