@@ -12,7 +12,6 @@ Add the text or code that you want and save your modifications by clicking on "S
 
 Please, don't forget to update the sidebar as well. To do so, click on the pen item at the top right corner of the side bar and add the modifications that you made on the home page.![](https://github.com/ag-demeaux/Lab-Wiki/blob/main/images/Screenshot%202024-05-21%20at%2014.43.24_2.png)
 
-
 ## How to add code to your section?
 Wikipage is written in Markup (Markdown derivative language). Here are few basics on Markdown:https://en.wikipedia.org/wiki/Markdown
 
@@ -24,4 +23,5 @@ To add some code to a section, use:
  `Your shell script here`
 
 ``
-
+### To know more about how to add more content to wiki page please check here
+https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content
