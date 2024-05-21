@@ -10,4 +10,4 @@ _General info_
 
 NGS data analysis
 ------------------------------------
-[[DNAseq analysis]]  
+[[DNA-seq analysis]]  
