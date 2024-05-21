@@ -1,6 +1,5 @@
 # How to update or add a new section to the wiki
 
-Go to the lab [wiki page](https://github.com/ag-demeaux/Lab-Wiki/wiki/) to access the Home page
 
 ## How to create a new section
 
