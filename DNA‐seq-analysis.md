@@ -1,4 +1,3 @@
-## DNA-seq analysis
 
 ### Quality check 
 
