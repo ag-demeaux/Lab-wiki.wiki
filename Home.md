@@ -1,7 +1,6 @@
-Welcome to the Laboratory of Evolutionary Genetics Wiki
+Welcome to the AG-demeaux lab Wiki
 ================================
 
-![](https://github.com/crolllab/Lab-Wiki/blob/master/images/LEG_logo_small.jpg)
 
 Meetings, communication and advice
 ------------------------------------
