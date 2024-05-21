@@ -7,6 +7,7 @@ fastqc is the most commonly used tool for NGS data quality checks. More info her
 ``fastqc fastq_file.gz -o out_put_directory
 ``
 ### Adapter trimming
+`trimmomatic` and `cutadapt` are the most commonly used tools for adapter trimming
 
 
 ```, shell
