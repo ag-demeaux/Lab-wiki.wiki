@@ -6,7 +6,7 @@ fastqc is the most commonly used tool for NGS data quality checks. More info her
 
 ``fastqc fastq_file.gz -o out_put_directory
 ``
-### Trimming the adapters
+### Adapter trimming
 
 
 ```, shell
