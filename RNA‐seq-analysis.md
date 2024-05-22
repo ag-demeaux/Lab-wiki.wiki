@@ -12,7 +12,7 @@ where R1 and R2 are the read 1 and read2, base is the base name of the input and
 # Index reference genome with STAR
 `STAR --runThreadN 4 --runMode genomeGenerate --genomeDir /reference_genome_dir/ --genomeFastaFiles reference_genome.fasta --genomeSAindexNbases 8` # adjust the last parameter according to the genome size
 
-# Convert annotation gff file to gtf if needed
+## Convert annotation gff file to gtf if needed
 `gffread annotation.gff -T -o annotation.gtf`
 
 # Mapping and Counting with STAR 
