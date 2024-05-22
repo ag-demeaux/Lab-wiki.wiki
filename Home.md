@@ -3,7 +3,7 @@ Welcome to the AG-demeaux lab Wiki
 
 General info
 ------------------------------------
-[[Lab meetings]]
+[[Lab meetings]]  
 [[How to update the wiki]]  
 
 NGS data analysis
