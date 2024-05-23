@@ -5,7 +5,7 @@ General info
 ------------------------------------
 [[Lab meetings]]  
 [[How to update the wiki]]   
-[[Guide for Phd students]] 
+[[Guide for PhD students]] 
 
 NGS data analysis
 ------------------------------------
