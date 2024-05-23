@@ -5,8 +5,8 @@ Meetings, communication and advice
 ------------------------------------
 _General info_  
 [[Lab meetings]]  
-[[How to update the wiki]]
-[Guide for PhD students]]
+[[How to update the wiki]]  
+[[Guide for PhD students]]
 
 NGS data analysis
 ------------------------------------
