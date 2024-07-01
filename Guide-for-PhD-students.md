@@ -5,3 +5,6 @@
 ### Dates and Deadlines
 https://mathnat.uni-koeln.de/en/phd/dates-and-deadlines
 
+### Doctoral regulations of the Faculty of Mathematics and Natural Sciences
+https://mathnat.uni-koeln.de/sites/dekanat/official/Formulare/Promotionen/2020_PO_MNF-UzK_engl.pdf
+
