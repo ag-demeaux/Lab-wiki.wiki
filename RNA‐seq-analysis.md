@@ -2,6 +2,9 @@
 `fastqc "${file}" -o output_dir -t 4` 
 t is the number of threads
 
+# Recommended: _multiqc_ to create nice report
+
+
 # Trimming adapter with Trimmomatic
 `java -jar trimmomatic-0.39.jar PE -threads 12 -phred 33 "$R1" "$R2" \`
 `"$base.trimmed.R1P.fastq.gz" "$base.trimmed.R1U.fastq.gz" "$base.trimmed.R2P.fastq.gz" "$base.trimmed.R2U.fastq.gz" \`
