@@ -13,4 +13,4 @@ NGS data analysis
 [[DNA‐seq analysis]]  
 [[RNA‐seq analysis]]
 
-[[SNP-calling mpileup]] 
+[[SNP calling using bcftools mpileup]] 
