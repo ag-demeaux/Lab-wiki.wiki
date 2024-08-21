@@ -11,3 +11,4 @@ NGS data analysis
 ------------------------------------
 [[DNA‐seq analysis]]  
 [[RNA‐seq analysis]]
+[[SNP calling mpileup]]
