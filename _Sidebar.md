@@ -11,6 +11,5 @@ _General info_
 NGS data analysis
 ------------------------------------
 [[DNA‐seq analysis]]  
-[[RNA‐seq analysis]]
-
+[[RNA‐seq analysis]]  
 [[SNP calling using bcftools mpileup]] 
