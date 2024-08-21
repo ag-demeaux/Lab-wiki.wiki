@@ -55,7 +55,7 @@ Then use reheader to rename all the samples
 
 `bcftools reheader --samples samplenames.txt ./inputname.vcf.gz -o ./outputname_rename.vcf.gz`
 
-# And this is the vcf file that are ready to proceed with exciting analyses!
+###  And this is the vcf file that are ready to proceed with exciting analyses!
 
 
 ## Flags
